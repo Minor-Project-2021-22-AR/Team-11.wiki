@@ -1,14 +1,16 @@
+![](https://5.imimg.com/data5/HV/WQ/MY-3919825/pick-and-place-robot-500x500.jpg)
+
 | Serial number| Source | Requirements                |Category|
 |--------------|---------------| ---------------|-----| 
 |1|Stake holder| Payload carrying capacity must be 250 grams.| Forces|
-|2|Stake holder| Work volume space must be 100X100X100mm.| 
-|3|Stake holder| Should have a good hold on the objects.|
-|4|Stake holder| Gripper must be working either on pneumatic or magnetic.|
+|2|Stake holder| Work volume space must be 100X100X100mm.| Kinematics|
+|3|Stake holder| Should have a good hold on the objects.| Geometry|
+|4|Stake holder| Gripper must be working either on pneumatic or magnetic.| Kinematics|
 |5|Stake holder| Installation must be easy.|
 |6| Stake holder| Should be modular.| Assembly.|
 |7|Stake holder | Low maintenance.| Maintenance.|
-|8|Stake holder| Easy to inspect and operate.|
-|9|Stake holder| Cost efficient.|
+|8|Stake holder| Easy to inspect and operate.| 
+|9|Stake holder| Cost efficient.| Cost |
 |10|Stake holder| Good user interface.|
 |11|Stake holder| Parts must be easily replaceable.|
 |12|Stake holder| Notify users in case of emergency.|
