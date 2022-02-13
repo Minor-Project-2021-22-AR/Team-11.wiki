@@ -15,5 +15,7 @@
 |13|Stake holder| Should be able to pick and place object of varied size.|
 |14|Stake holder| Minimize manual operation.|
 |15|Stake holder| Durable.|
+|16|Stake holder| Emergency stop switch.|
+|17|Stake holder| Communicate using mobile app.|
 
   
