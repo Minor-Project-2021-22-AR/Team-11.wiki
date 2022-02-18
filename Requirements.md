@@ -13,7 +13,7 @@
 |9|Stake holder| Cost efficient.| Cost |
 |10|Stake holder| Good user interface.|
 |11|Stake holder| Parts must be easily replaceable.|
-|12|Stake holder| Notify users in case of emergency.|
+|12|Stake holder| Notify users in case of emergency.|Safety|
 |13|Stake holder| Should be able to pick and place object of varied size.|
 |14|Stake holder| Minimize manual operation.|
 |15|Stake holder| Durable.|
