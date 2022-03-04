@@ -1,4 +1,5 @@
 BLACK BOX
 
-![image](https://user-images.githubusercontent.com/54435697/156786755-a2a54540-8831-4d92-9f8f-31774be67568.png)
+![image](https://user-images.githubusercontent.com/54435697/156787028-0cc0cac8-99c2-4bc9-a427-d58c36d6a6a3.png)
+
 
