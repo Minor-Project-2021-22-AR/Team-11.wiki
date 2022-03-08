@@ -1,1 +1,1 @@
-The overall function is to develop a human controlled four degrees of robot which will be useful to detect the object, pick the object from source location and places it to the desired location, it eases the process of sorting, process of displacing heavy objects. 
+The overall function is to develop a human controlled four degrees of robot which will be useful to detect the object, pick the object from source location and place it to the desired location, it eases the process of sorting, process of displacing heavy objects. 
