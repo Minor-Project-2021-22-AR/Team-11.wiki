@@ -1,0 +1,1 @@
+To implement pick and place robot to ease the process of sorting, process of moving heavy material and this also eliminates human error and reduces human intervention to get more precise work. The robot is implemented with four degrees of freedom.
