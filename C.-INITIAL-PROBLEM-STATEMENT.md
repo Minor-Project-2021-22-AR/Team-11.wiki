@@ -1,1 +1,1 @@
-# To develop an 3 axis scara robot which could help the students to learn about the picking and  placing of object
+The project deals with implementing pick and place robot using Robo-Arduino for any pick and place functions. The chassis is provided with omni wheels that supports the displacement of robotic arm.
