@@ -1,1 +1,1 @@
-# The overall function is to develop a 3 axis robot  which is useful to  pick and place the object at the desired location and which is easy to  demonstrate to the student  
+The overall function is to develop a human controlled four degrees of robot which will be useful to detect the object, pick the object from source location and places it to the desired location, it eases the process of sorting, process of displacing heavy objects. 
