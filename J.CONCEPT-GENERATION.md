@@ -4,7 +4,7 @@ CONCEPT 1
 
 CONCEPT 2
 
-![image](https://user-images.githubusercontent.com/54435697/156779743-d7044355-98d3-4c75-8b7f-b4e4a90199b6.png)
+![20220318_140515](https://user-images.githubusercontent.com/54939652/158966156-fb07b14d-fc98-453a-ab1e-6a44492d35a2.jpg)
 
 CONCEPT 3
 
@@ -13,4 +13,4 @@ CONCEPT 3
 
 CONCEPT 4
 
-![image](https://user-images.githubusercontent.com/54435697/156781109-eb56a8af-b206-4019-8c1e-13c61b17e011.png)
+![20220318_140455](https://user-images.githubusercontent.com/54939652/158966370-b847b076-c5a7-437a-848b-4e593d7ecca7.jpg)
