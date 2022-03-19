@@ -5,9 +5,7 @@ CONCEPT A
 
 
 CONCEPT B
-![20220319_101340](https://user-images.githubusercontent.com/54435697/159108920-92dfa1cf-d2a6-4025-a946-9b73f4b1030b.jpg)
-
-
+![image](https://user-images.githubusercontent.com/54436218/159110318-62fc6e16-b8a4-4988-b568-a7ed04ac3b8d.png)
 
 CONCEPT C
 
