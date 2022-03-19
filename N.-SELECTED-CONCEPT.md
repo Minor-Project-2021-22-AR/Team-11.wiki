@@ -1,6 +1,6 @@
 # Selected concept
 ## concept 4
 
+![image](https://user-images.githubusercontent.com/54436218/159110379-ad5c672e-8038-49f9-bd01-30a8a2c58638.png)
 
-![20220318_140455](https://user-images.githubusercontent.com/54939652/158966727-638ec040-9c95-427a-a048-438c397df42d.jpg)
 
