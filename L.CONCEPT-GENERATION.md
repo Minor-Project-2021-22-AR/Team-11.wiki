@@ -1,6 +1,7 @@
 
 CONCEPT A
-![20220319_101313](https://user-images.githubusercontent.com/54435697/159108911-ec6cee19-fba0-43c6-a795-77d3bc17f99c.jpg)
+![image](https://user-images.githubusercontent.com/54436218/159110174-1c3004d3-4c40-4ce6-a8e4-82564d8eea6a.png)
+
 
 
 CONCEPT B
@@ -10,13 +11,15 @@ CONCEPT B
 
 CONCEPT C
 
-![20220319_101403](https://user-images.githubusercontent.com/54435697/159108958-0be35a14-bb9d-4d30-b8f9-d7ac1fa6eb3a.jpg)
+![image](https://user-images.githubusercontent.com/54436218/159110140-ce3e9e4a-79fb-4426-944a-63b88b4b2970.png)
+
 
 
 
 CONCEPT D
 
-![20220319_101431](https://user-images.githubusercontent.com/54435697/159109010-23034665-8c44-45d1-8a41-22f72f60d780.jpg)
+![image](https://user-images.githubusercontent.com/54436218/159110210-658d5fe6-4ca7-4843-9e52-bdde1626fc2d.png)
+
 
 
 
