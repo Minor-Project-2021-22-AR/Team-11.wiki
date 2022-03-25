@@ -5,7 +5,7 @@ CONCEPT A
 
 
 CONCEPT B
-![image](https://user-images.githubusercontent.com/54436218/159110318-62fc6e16-b8a4-4988-b568-a7ed04ac3b8d.png)
+
 
 CONCEPT C
 
